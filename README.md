@@ -1,54 +1,58 @@
 # SYBRIX
 
-**Local-first AI execution and orchestration for real engineering and computing environments.**
+**A governed, local-first AI execution and orchestration platform connecting language models to real computing and engineering environments.**
 
-![MCP](https://img.shields.io/badge/Protocol-MCP-334155) ![Status](https://img.shields.io/badge/Status-Active%20development-0f766e) ![Scope](https://img.shields.io/badge/Repository-Technical%20showcase-475569)
+SYBRIX turns model-proposed tool calls into bounded execution and observable outcomes through MCP. It separates reasoning from authorization, coordinates dependent work, and validates results.
 
-SYBRIX bridges the gap between an AI-generated answer and a real, independently verifiable outcome. It connects language models to computers, engineering software and data systems through governed Model Context Protocol (MCP) tools.
+## Technical demonstration
+
+[![Watch the technical showcase](assets/media/workflow.png)](assets/media/SYBRIX_TECHNICAL_SHOWCASE.mp4)
+
+**[Watch or download the demonstration (MP4)](assets/media/SYBRIX_TECHNICAL_SHOWCASE.mp4)**
+
+The edited demonstration opens with genuine SYBRIX and FreeCAD recordings. The workflow is a real execution record completed on 7 December 2026, viewed afterwards through the read-only dashboard. It is not a rerun. Internal identifiers and permission details are redacted.
+
+| Real interface | Evidence |
+| --- | --- |
+| [Capabilities](assets/media/tools.png) | Declared tool registry and application presence; 92 registered in code does not mean 92 tested tools. |
+| [Workflow](assets/media/workflow.png) | Three dependent steps succeeded; static audit coverage was partial. |
+| [FreeCAD](assets/media/cad.png) | Actual synthetic part: 40 × 30 × 12 mm, 6 mm through bore; STEP round-trip verification passed. |
+
+## Observed results
+
+| Bounded demonstration | Result |
+| --- | --- |
+| Independent Linux, Windows and Android/Termux calls | 3/3 matching synthetic markers |
+| Existing attested ToolForge read connector | HTTP 200 |
+| Dependent workflow | 3/3 steps succeeded |
+| Live gateway denial canaries | 4/4 expected denials |
+| Selected local software tests | 67/67 passed |
+| FreeCAD synthetic model and STEP round-trip | Passed |
+
+These are different test scopes, not an aggregate success rate or a comprehensive security certification. No full cross-device DAG, new ToolForge approval cycle, CAM execution or live Grok integration is claimed. The fresh SolidWorks attempt was not completed because the application was not running.
 
 ## Architecture
 
 ![SYBRIX conceptual architecture](assets/SYBRIX_ARCHITECTURE.svg)
 
-Model planning is separated from local authorization, orchestration, execution and evidence collection. The model cannot authorize its own privileged operations.
-
-## Capabilities
-
-| Capability | Evidence status |
-| --- | --- |
-| Linux and Windows connectivity | Live read-only checks |
-| Browser and database interfaces | Live read-only checks |
-| Workflow execution and traceability | Historical operational evidence |
-| Android connectivity | Implemented; historical evidence |
-| CAD creation and geometry verification | Historical qualified fixture |
-| Project intelligence and impact analysis | Under development |
-| Grok provider integration | Proposed; not live verified |
-
-## Engineering demonstration
-
-A documented synthetic CAD fixture generated a plate in SolidWorks, exported a STEP model and checked the geometry in FreeCAD. The verified envelope was 170 x 130 x 18 mm, with three features and a volume of approximately 393,767.81 mm3. This is historical geometry validation, not manufacturing certification.
-
-See the [demo evidence summary](demo/README.md).
+MCP exposes structured capabilities. SYBRIX also coordinates workflow state, local authorization, device execution and evidence collection. It does not delegate privileged authorization to the language model.
 
 ## Building with Grok
 
-The proposed integration uses Grok for reasoning and planning while SYBRIX retains authorization, tool validation and evidence collection locally. Initial evaluation will focus on read-only synthetic tools, schema compliance, task success, recovery and engineering accuracy. Sanitized, reproducible findings could provide useful feedback to the Grok team.
+Grok is a proposed reasoning provider for planning and structured tool-call proposals. SYBRIX retains local authorization, execution and verification. A limited evaluation could measure task completion, schema compliance, tool failure handling and geometry accuracy on synthetic fixtures, with sanitized feedback.
 
-See the [integration plan](GROK_INTEGRATION.md).
+No authorized live Grok API integration has been demonstrated. SYBRIX is an independent project, not a product or official partner of xAI.
 
 ## Explore
 
-- [Architecture](ARCHITECTURE.md)
-- [Capabilities](CAPABILITIES.md)
-- [Security overview](SECURITY_OVERVIEW.md)
-- [Roadmap](ROADMAP.md)
+[Architecture](ARCHITECTURE.md) · [Capabilities](CAPABILITIES.md) · [Security overview](SECURITY_OVERVIEW.md) · [Integration plan](GROK_INTEGRATION.md) · [Roadmap](ROADMAP.md)
 
 ## Developer
 
-Hosam Hassan — independent developer and SYBRIX builder.
+**Hosam Hassan** — independent developer and SYBRIX builder.
 
-[GitHub](https://github.com/mharubber-maker) | [X](https://x.com/HosamHassan1986)
+[GitHub](https://github.com/mharubber-maker) · [X](https://x.com/HosamHassan1986)
 
 ## Repository scope
 
-This is a documentation-only technical showcase. The core implementation remains private. No source-code license is granted by this repository. Third-party names identify technologies, not partnerships or endorsements. Grok integration is planned, not a verified partnership or deployment.
+Documentation and technical evidence only. The core implementation remains private. No source-code license grant, manufacturing approval or third-party endorsement is implied.
