@@ -4,6 +4,14 @@
 
 SYBRIX turns model-proposed tool calls into bounded execution and observable outcomes through MCP. It separates reasoning from authorization, coordinates dependent work, and validates results.
 
+## Official website
+
+**[SYBRIX — From AI Reasoning to Real-World Execution](https://sybrix.mha-rubber.com/)**
+
+[Interactive demo](https://sybrix.mha-rubber.com/demo) · [Technical showcase](https://sybrix.mha-rubber.com/showcase) · [Watch video](https://sybrix.mha-rubber.com/product-assets/SYBRIX_TECHNICAL_SHOWCASE.mp4) · [Architecture](https://sybrix.mha-rubber.com/architecture) · [Grok evaluation](https://sybrix.mha-rubber.com/grok) · [Documentation](https://sybrix.mha-rubber.com/docs)
+
+The official product website is live. Public demonstrations are deterministic client-side simulations, not production execution. Protected MCP access remains authorized only.
+
 ## Technical demonstration
 
 [![Watch the technical showcase](assets/media/workflow.png)](assets/media/SYBRIX_TECHNICAL_SHOWCASE.mp4)
@@ -46,6 +54,14 @@ No authorized live Grok API integration has been demonstrated. SYBRIX is an inde
 ## Explore
 
 [Architecture](ARCHITECTURE.md) · [Capabilities](CAPABILITIES.md) · [Security overview](SECURITY_OVERVIEW.md) · [Integration plan](GROK_INTEGRATION.md) · [Roadmap](ROADMAP.md)
+
+## Additional public references
+
+- [Platform overview](PLATFORM_OVERVIEW.md)
+- [Technical evidence](TECHNICAL_EVIDENCE.md)
+- [Interactive demo guide](demo/README.md)
+- [Proposed 30-day Grok evaluation plan](GROK_EVALUATION_PLAN.md)
+- [FAQ](FAQ.md)
 
 ## Developer
 
