@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/nexus-primary-dark.svg">
+  <img alt="SYBRIX" src="assets/brand/nexus-primary-light.svg" width="300">
+</picture>
+
 # SYBRIX
 
 **A governed, local-first AI execution and orchestration platform connecting language models to real computing and engineering environments.**
@@ -10,7 +15,7 @@ SYBRIX turns model-proposed tool calls into bounded execution and observable out
 
 [Interactive demo](https://sybrix.mha-rubber.com/demo) · [Technical showcase](https://sybrix.mha-rubber.com/showcase) · [Watch video](https://sybrix.mha-rubber.com/product-assets/SYBRIX_TECHNICAL_SHOWCASE.mp4) · [Architecture](https://sybrix.mha-rubber.com/architecture) · [Grok evaluation](https://sybrix.mha-rubber.com/grok) · [Documentation](https://sybrix.mha-rubber.com/docs)
 
-The official product website is live. Public demonstrations are deterministic client-side simulations, not production execution. Protected MCP access remains authorized only.
+The official product website V2 is live with the NEXUS identity, interactive architecture, mobile navigation and six client-side demonstration groups, including Follow an AI Task Through SYBRIX. Public demonstrations are deterministic simulations, not production execution. Protected MCP access remains authorized only.
 
 ## Technical demonstration
 
