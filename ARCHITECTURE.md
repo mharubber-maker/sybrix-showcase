@@ -1,7 +1,9 @@
 # Conceptual architecture
 
-AI model → MCP gateway → authorization → orchestration → execution → verification.
+![Conceptual architecture](assets/SYBRIX_ARCHITECTURE.svg)
 
-Models propose structured operations; policy decides independently. Workflow state and dependency coordination precede bounded execution. Results are checked against defined criteria and evidence. Knowledge and memory provide contextual support, not authority.
+AI models → MCP & governance → ToolForge / Workflow Engine / Project Intelligence → execution workers & connected devices → verification & evidence.
 
-Public product content and the deterministic browser demonstration have no production execution connection. Protected MCP clients and private operator tooling retain their existing authentication. This conceptual map deliberately omits internal routing, secrets, privileged schemas and device identifiers.
+Models propose structured operations; policy decides independently. ToolForge supports bounded tool candidates and review, the Workflow Engine tracks dependencies and step state, and Project Intelligence supports read-only project analysis (in development). Knowledge & Memory supplies relevant context and reviewed lessons, not authority. Approved work is routed to suitable execution environments; results are checked against defined criteria.
+
+The [interactive architecture](https://sybrix.mha-rubber.com/architecture) is conceptual, not a live production monitor. Public content and the six deterministic browser demonstration groups have no production execution connection. Protected clients retain existing authentication. The map deliberately omits internal routing, secrets, privileged schemas and device identifiers.

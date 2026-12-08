@@ -1,79 +1,104 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/nexus-primary-dark.svg">
-  <img alt="SYBRIX" src="assets/brand/nexus-primary-light.svg" width="300">
+  <img alt="SYBRIX — NEXUS identity" src="assets/brand/nexus-primary-light.svg" width="320">
 </picture>
 
-# SYBRIX
+# From AI Reasoning to Real-World Execution.
 
-**A governed, local-first AI execution and orchestration platform connecting language models to real computing and engineering environments.**
+**A governed, local-first AI execution and orchestration platform connecting language models to real computing and engineering environments through MCP.**
 
-SYBRIX turns model-proposed tool calls into bounded execution and observable outcomes through MCP. It separates reasoning from authorization, coordinates dependent work, and validates results.
+SYBRIX separates reasoning from authorization, coordinates dependent work, routes approved operations to connected environments and checks outcomes against defined criteria. It is an independent developer platform, not a public execution endpoint.
 
-## Official website
+[Official website](https://sybrix.mha-rubber.com) · [Interactive demo](https://sybrix.mha-rubber.com/demo) · [Architecture](https://sybrix.mha-rubber.com/architecture) · [Capabilities](https://sybrix.mha-rubber.com/capabilities) · [Technical evidence](https://sybrix.mha-rubber.com/showcase) · [Grok evaluation](https://sybrix.mha-rubber.com/grok) · [Documentation](https://sybrix.mha-rubber.com/docs)
 
-**[SYBRIX — From AI Reasoning to Real-World Execution](https://sybrix.mha-rubber.com/)**
+The official V2 website is live with the NEXUS identity, interactive architecture and mobile navigation. Its six demonstration groups are deterministic browser-only simulations; they do not execute work on production devices.
 
-[Interactive demo](https://sybrix.mha-rubber.com/demo) · [Technical showcase](https://sybrix.mha-rubber.com/showcase) · [Watch video](https://sybrix.mha-rubber.com/product-assets/SYBRIX_TECHNICAL_SHOWCASE.mp4) · [Architecture](https://sybrix.mha-rubber.com/architecture) · [Grok evaluation](https://sybrix.mha-rubber.com/grok) · [Documentation](https://sybrix.mha-rubber.com/docs)
+## See SYBRIX in action
 
-The official product website V2 is live with the NEXUS identity, interactive architecture, mobile navigation and six client-side demonstration groups, including Follow an AI Task Through SYBRIX. Public demonstrations are deterministic simulations, not production execution. Protected MCP access remains authorized only.
+[![Watch the approved technical showcase](assets/media/workflow.png)](https://sybrix.mha-rubber.com/product-assets/SYBRIX_TECHNICAL_SHOWCASE.mp4)
 
-## Technical demonstration
+[Watch the 63-second technical showcase](https://sybrix.mha-rubber.com/showcase) · [Original MP4](assets/media/SYBRIX_TECHNICAL_SHOWCASE.mp4)
 
-[![Watch the technical showcase](assets/media/workflow.png)](assets/media/SYBRIX_TECHNICAL_SHOWCASE.mp4)
+The approved recording includes genuine SYBRIX and FreeCAD interfaces and a completed workflow from 7 December 2026, viewed afterwards in the read-only dashboard. It is historical evidence, not a live rerun. The original media remain unchanged, including their historical interface identity.
 
-**[Watch or download the demonstration (MP4)](assets/media/SYBRIX_TECHNICAL_SHOWCASE.mp4)**
+## Core engines
 
-The edited demonstration opens with genuine SYBRIX and FreeCAD recordings. The workflow is a real execution record completed on 7 December 2026, viewed afterwards through the read-only dashboard. It is not a rerun. Internal identifiers and permission details are redacted.
+| Engine | Practical value |
+|---|---|
+| ToolForge | Create, validate and manage tool candidates through governed review. |
+| Workflow Engine | Coordinate dependent tasks and handle prerequisite outcomes. |
+| Multi-Device Execution | Route approved work to suitable computing environments. |
+| Project Intelligence | Inspect project structure and reason about change impact. |
+| Knowledge & Memory | Use relevant project evidence and reviewed lessons to inform work. |
+| Governance & Verification | Enforce authorization and check outcomes against defined criteria. |
 
-| Real interface | Evidence |
-| --- | --- |
-| [Capabilities](assets/media/tools.png) | Declared tool registry and application presence; 92 registered in code does not mean 92 tested tools. |
-| [Workflow](assets/media/workflow.png) | Three dependent steps succeeded; static audit coverage was partial. |
-| [FreeCAD](assets/media/cad.png) | Actual synthetic part: 40 × 30 × 12 mm, 6 mm through bore; STEP round-trip verification passed. |
-
-## Observed results
-
-| Bounded demonstration | Result |
-| --- | --- |
-| Independent Linux, Windows and Android/Termux calls | 3/3 matching synthetic markers |
-| Existing attested ToolForge read connector | HTTP 200 |
-| Dependent workflow | 3/3 steps succeeded |
-| Live gateway denial canaries | 4/4 expected denials |
-| Selected local software tests | 67/67 passed |
-| FreeCAD synthetic model and STEP round-trip | Passed |
-
-These are different test scopes, not an aggregate success rate or a comprehensive security certification. No full cross-device DAG, new ToolForge approval cycle, CAM execution or live Grok integration is claimed. The fresh SolidWorks attempt was not completed because the application was not running.
+Implementation and verification are separate. Project Intelligence remains in development; Knowledge & Memory is implemented but not benchmarked in the approved showcase. See [capability reference](CAPABILITIES.md) for mechanisms, scoped evidence and limitations.
 
 ## Architecture
 
-![SYBRIX conceptual architecture](assets/SYBRIX_ARCHITECTURE.svg)
+![Conceptual architecture, not live telemetry](assets/SYBRIX_ARCHITECTURE.svg)
 
-MCP exposes structured capabilities. SYBRIX also coordinates workflow state, local authorization, device execution and evidence collection. It does not delegate privileged authorization to the language model.
+AI models propose structured tasks. MCP and independent governance evaluate authorization; ToolForge, workflow orchestration and project intelligence support bounded work. Execution workers and connected devices return results for verification and evidence. Knowledge supports decisions, not authority.
 
-## Building with Grok
+[Explore interactive architecture](https://sybrix.mha-rubber.com/architecture) · [Conceptual architecture reference](ARCHITECTURE.md)
 
-Grok is a proposed reasoning provider for planning and structured tool-call proposals. SYBRIX retains local authorization, execution and verification. A limited evaluation could measure task completion, schema compliance, tool failure handling and geometry accuracy on synthetic fixtures, with sanitized feedback.
+## Verified execution
 
-No authorized live Grok API integration has been demonstrated. SYBRIX is an independent project, not a product or official partner of xAI.
+Approved historical evidence, 7 December 2026:
 
-## Explore
+| Bounded test | Observed result |
+|---|---|
+| Independent Linux, Windows and Android/Termux calls | 3/3 matching synthetic markers |
+| Existing attested ToolForge read connector | HTTP 200 |
+| Dependent workflow | 3/3 steps succeeded; static audit coverage partial |
+| Gateway denial canaries | 4/4 expected denials |
+| Selected local software tests | 67/67 passed |
+| Synthetic FreeCAD fixture and STEP round-trip | PASS |
 
-[Architecture](ARCHITECTURE.md) · [Capabilities](CAPABILITIES.md) · [Security overview](SECURITY_OVERVIEW.md) · [Integration plan](GROK_INTEGRATION.md) · [Roadmap](ROADMAP.md)
+These are separate test scopes, not an aggregate success rate or comprehensive certification. The 92 tools observed registered in code are not 92 tested or production-ready tools. No complete new ToolForge approval cycle, full cross-device DAG, CAM execution, completed fresh SolidWorks attempt or live Grok integration is claimed.
 
-## Additional public references
+[Technical evidence and limitations](TECHNICAL_EVIDENCE.md) · [Approved tool interface](assets/media/tools.png)
 
-- [Platform overview](PLATFORM_OVERVIEW.md)
-- [Technical evidence](TECHNICAL_EVIDENCE.md)
-- [Interactive demo guide](demo/README.md)
-- [Proposed 30-day Grok evaluation plan](GROK_EVALUATION_PLAN.md)
-- [FAQ](FAQ.md)
+## Industrial applications
+
+| Approved historical image | Application and boundary |
+|---|---|
+| [Synthetic CAD fixture](assets/media/cad.png) | Engineering verification of a 40 × 30 × 12 mm block with a 6 mm through bore; STEP round-trip passed. |
+| [Completed workflow](assets/media/workflow.png) | Dependent workflow coordination; manufacturing preparation is not evidence of CAM execution. |
+
+Other intended applications include AI-assisted engineering preparation, project impact analysis and software automation. [Explore industrial use cases](https://sybrix.mha-rubber.com/use-cases).
+
+## Building and evaluating with Grok
+
+Proposed role: Grok supplies reasoning and structured proposals; SYBRIX retains independent authorization, execution and verification. The proposed 30-day evaluation measures tool calling, structured outputs, multi-step reasoning, dependencies, workflow and cross-device planning, engineering reasoning, geometry verification, failure recovery and authorization compliance. Sanitized reproducible developer feedback is a planned deliverable.
+
+[30-day evaluation protocol](GROK_EVALUATION_PLAN.md) · [Integration boundaries](GROK_INTEGRATION.md)
+
+No live authorized Grok integration, acceptance or partnership is claimed. Access and applicable terms must be confirmed first; a Grok Ultra subscription is not assumed to include API credits or credentials.
+
+## Technical documentation
+
+| Reference | Scope |
+|---|---|
+| [Platform overview](PLATFORM_OVERVIEW.md) | Product and five pillars |
+| [Architecture](ARCHITECTURE.md) | Conceptual flow and isolation |
+| [Capabilities](CAPABILITIES.md) | Mechanisms, status, evidence and limitations |
+| [Security overview](SECURITY_OVERVIEW.md) | Independent authorization and public boundaries |
+| [Technical evidence](TECHNICAL_EVIDENCE.md) | Historical test scopes |
+| [Interactive demo guide](demo/README.md) | Six fixed simulations |
+| [Grok evaluation plan](GROK_EVALUATION_PLAN.md) | Proposed 30-day protocol |
+| [Grok integration](GROK_INTEGRATION.md) | Proposed role and prerequisites |
+| [Roadmap](ROADMAP.md) | Released, in development and planned |
+| [FAQ](FAQ.md) | Access and disclosure boundaries |
 
 ## Developer
 
-**Hosam Hassan** — independent developer and SYBRIX builder.
+**Hosam Hassan** — independent developer building SYBRIX.
 
-[GitHub](https://github.com/mharubber-maker) · [X](https://x.com/HosamHassan1986)
+[GitHub profile](https://github.com/mharubber-maker) · [X](https://x.com/HosamHassan1986) · [Website](https://sybrix.mha-rubber.com)
 
-## Repository scope
+## Public disclosure
 
-Documentation and technical evidence only. The core implementation remains private. No source-code license grant, manufacturing approval or third-party endorsement is implied.
+This repository is a public showcase of documentation, approved visual assets and scoped technical evidence. It is not a release of the private implementation or an open-source distribution. No source-code license grant, security certification, manufacturing approval or third-party endorsement is implied. The official website does not depend on the factory website or its data; existing external integration disclosures and legal pages remain separate. Protected execution requires authorization.
+
+[Privacy](https://sybrix.mha-rubber.com/privacy) · [Terms](https://sybrix.mha-rubber.com/terms) · [External integration disclosure](https://sybrix.mha-rubber.com/integrations/google)

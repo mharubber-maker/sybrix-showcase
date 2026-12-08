@@ -1,6 +1,6 @@
 # FAQ
 
-**Does the demo execute commands?** No. It is deterministic client-side simulation.
+**Does the demo execute commands?** No. The six public demonstration groups are deterministic client-side simulations, including the integrated five-stage task journey.
 
 **Are 92 tools tested?** No. 92 were observed registered in code during the historical showcase.
 
